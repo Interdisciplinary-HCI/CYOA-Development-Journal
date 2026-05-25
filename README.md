@@ -1,1 +1,1 @@
-# CYOA-Bioinformatics
+# CYOA-Development-Journal
