@@ -15,4 +15,4 @@ Players can play this game as an RPG, but this game is not intended as an RPG. E
 
 I began watching videos of custom-building gaming PCs. ... Yes, I have zero funding, but most Steam games require a Windows machine with a GPU!! And most new large-language model-related software now assume that the user has a GPU-loaded machine. It has been about 15 years since I have had a personal Windows machine and I have never really had the most game-enabling machines anyways, so my grasp on the normality in the Windows ecosystem is weak. Is it now normal to have a Windows machine with a GPU? I am not trying to make a game that requires a GPU, but yeah I am rethinking about tools at hand. A gaming PC is an interesting concept; one can have console systems to play some major games specially developed for that system, but to take advantage of the keyboard, mouse, and most interactive systems afforded by a computer, one must have an entire PC with regular functionalities. Amusing, amusing.
 
-![2026-06-09 Design Considerations](./journals/images/2026-06-09_Design_Considerations.png)
+![2026-06-09 Design Considerations](./images/2026-06-09_Design_Considerations.png)
