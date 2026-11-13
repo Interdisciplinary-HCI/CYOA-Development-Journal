@@ -1,7 +1,7 @@
 # Content and Creative Works
 
-Unless otherwise indicated, all written content, research reflections, interactive narratives, game scripts, original artwork, and other creative works published on this website are © 2026 Hannah Kim. All rights reserved.
+© 2026 Hannah Kim. Unless otherwise noted, original journal entries on this website are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/).
 
-No permission is granted to reproduce, redistribute, modify, or commercially exploit these materials without prior written permission.
+You may share and adapt these materials for noncommercial purposes with appropriate attribution and an indication of modifications.
 
-This notice does not apply to software and source code explicitly released under a separate open-source license, or to third-party materials governed by their respective licenses.
+Visitor comments and third-party materials are excluded from this license and remain subject to their respective rights.
